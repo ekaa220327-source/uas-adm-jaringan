@@ -1,0 +1,16 @@
+$TTL 3600
+@   IN SOA ns1.eka.lab. admin.eka.lab. (2026122901 3600 900 604800 3600)
+@        IN NS    ns1.eka.lab.
+@        IN A     192.168.16.2
+ns1      IN A     192.168.16.2
+www      IN A     192.168.16.2
+ftp      IN A     192.168.16.2
+mail     IN A     192.168.16.2
+panel    IN A     192.168.16.2
+monitor  IN A     192.168.16.2
+security IN A     192.168.16.2
+cv       IN CNAME www
+@        IN MX 10 mail.eka.lab.
+@        IN TXT   "v=spf1 mx ~all"
+_dmarc   IN TXT   "v=DMARC1; p=none; rua=mailto:admin@eka.lab"
+default._domainkey IN TXT "v=DKIM1; k=rsa; p="

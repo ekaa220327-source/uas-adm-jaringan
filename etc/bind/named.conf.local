@@ -1,0 +1,12 @@
+//
+// Do any local configuration here
+//
+
+zone "eka.lab" {
+    type master;
+    file "/etc/bind/db.eka";
+};
+zone "eka.internal" {
+    type master;
+    file "/etc/bind/db.eka-internal";
+};

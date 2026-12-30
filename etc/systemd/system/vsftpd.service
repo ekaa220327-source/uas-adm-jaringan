@@ -1,0 +1,11 @@
+[Unit]
+Description=vsftpd FTPS
+After=network.target
+
+[Service]
+RuntimeDirectory=vsftpd/empty
+ExecStart=/opt/vsftpd/usr/sbin/vsftpd /etc/vsftpd.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+$TTL 3600
+@      IN SOA ns1.eka.internal. admin.eka.internal. (2026122901 3600 900 604800 3600)
+@      IN NS  ns1.eka.internal.
+@      IN A   192.168.16.2
+ns1    IN A   192.168.16.2
+mail   IN A   192.168.16.2
+@      IN MX 10 mail.eka.internal.
+@      IN TXT "v=spf1 mx ~all"
+_dmarc IN TXT "v=DMARC1; p=none; rua=mailto:admin@eka.internal"
+
+v1-ed25519-20261229._domainkey.eka.internal. IN TXT "v=DKIM1; k=ed25519; h=sha256; p=hlbrXNWR7XqNZIHJUIGlCSvadkF+NkDcDMj7xevIRHU="
+v1-rsa-20261229._domainkey.eka.internal. IN TXT (
+    "v=DKIM1; k=rsa; h=sha256; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyke+V7vXEnVfTeyaUeBxa35b12McFmxv3Rs3aMJoiKs5DK0CuliFqKqd3Hx7UBgstn1udJ7a38wnAg/vyd/grQdmoH5fPetRnkuEiwqtFftktJxs1zFtY9fIQVzDMlbm8IOG3FC7YworzspQR8utAaRDaVTP9yPbTVvUbgIp7px0X0QAJMdtHrZ"
+    "mPFf3EBxrr0nE3Giq1PfwomjNbouPVm+cNsZgyN36NH0Q0QZ7E6CRsPDayA8xnBo3+MAaTkMdrj2HGswZ84OwnpR6bO6bo269VEY5AA0+YRtiwBmco8KAUyw2Wcto8KPDDMaJuhzqU8mG/UeiTdE+LtA+jfrKDQIDAQAB"
+)
